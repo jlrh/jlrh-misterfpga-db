@@ -93,7 +93,7 @@ publicada. No se edita a mano.
 | Solar Assault (FF, Konami, 1997) | 1997 | konami | `ffgticlub_20261113` | Solar Assault (FF, Konami, 1997).mra |
 | Solar Assault CRT 480i (FF, Konami, 1997) | 1997 | konami | `ffgticlubsd_20261116` | Solar Assault CRT 480i (FF, Konami, 1997).mra |
 | Aero Fighters (FF, Video System, 1992) |  |  | `ffaerofgt_20260917` | Aero Fighters (FF, Video System, 1992).mra |
-| After the War (FF, Dinamic-Inder, 1991) |  |  | `ffmegaphx_20261216` | After the War (FF, Dinamic-Inder, 1991).mra |
+| After the War (FF, Dinamic-Inder, 1991) | 1991 | inder | `ffmegaphx_20261216` | After the War (FF, Dinamic-Inder, 1991).mra |
 | Asterix (FF ver EAD) |  | konami | `ffasterix_20260929` | Asterix (FF ver EAD).mra |
 | Operation Wolf (FF, World, rev 2, set 1) |  | taito | `ffopwolf_20260718` | Operation Wolf (FF, World, rev 2, set 1).mra |
 | Squash (FF, Gaelco, 1992) |  |  | `ffsquash_20260918` | Squash (FF, Gaelco, 1992).mra |
