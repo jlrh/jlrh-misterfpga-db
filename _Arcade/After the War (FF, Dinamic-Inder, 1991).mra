@@ -1,0 +1,53 @@
+<misterromdescription>
+    <rotation>horizontal</rotation>
+    <name>After the War (FF, Dinamic-Inder, 1991)</name>
+    <setname>afterwar</setname>
+    <mameversion>0290</mameversion>
+    <year>1991</year>
+    <manufacturer>Dinamic / Inder</manufacturer>
+    <players>2</players>
+    <rbf>ffmegaphx</rbf>
+    <joystick>8</joystick>
+    <region>World</region>
+    <rom index="0" zip="afterwar.zip" md5="None">
+        <part>
+            03 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00
+        </part>
+        <interleave output="16">
+            <part name="aw.u32" crc="b99703d4" map="01"/>
+            <part name="aw.u21" crc="f11e7449" map="10"/>
+        </interleave>
+        <interleave output="16">
+            <part name="aw0.u38" crc="91a80067" map="01"/>
+            <part name="aw1.u27" crc="43812d35" map="10"/>
+        </interleave>
+        <interleave output="16">
+            <part name="aw2.u37" crc="bcb7be40" map="01"/>
+            <part name="aw3.u26" crc="45963256" map="10"/>
+        </interleave>
+        <interleave output="16">
+            <part name="aw4.u36" crc="93d091a7" map="01"/>
+            <part name="aw5.u25" crc="e6044d6e" map="10"/>
+        </interleave>
+        <part repeat="0x40000"> FF</part>
+        <part name="sonido_aw1.u39" crc="14368d11"/>
+        <part repeat="0x20000"> FF</part>
+        <part name="sonido_aw0.u35" crc="cd22f2a4"/>
+    </rom>
+    <rom index="1">
+        <part>00 80</part>
+    </rom>
+    <switches page_id="1" page_name="Switches" base="16" default="b6,14">
+        <DSW1/>
+        <dip name="Coin A" bits="0,2" ids="1/4,2/1,1/2,4/1,1/3,3/1,1/1,5/1"/>
+        <dip name="Coin B" bits="3,5" ids="1/4,2/1,1/2,4/1,1/3,3/1,1/1,5/1"/>
+        <dip name="Lives" bits="6,7" ids="1,2,3,4"/>
+        <DSW2/>
+        <dip name="Demo Sounds" bits="8" ids="On,Off"/>
+        <dip name="Service Mode" bits="9" ids="Off,On"/>
+        <dip name="Radioactivity" bits="10,11" ids="Slow,Normal,Fast,Fastest"/>
+        <dip name="Difficulty" bits="12,13" ids="Easy,Normal,Hard,Hardest"/>
+    </switches>
+    <buttons names="button 1,button 2,change floor,Start,Coin,Core credits" default="A,B,X,Start,Select,-" count="2"/>
+</misterromdescription>

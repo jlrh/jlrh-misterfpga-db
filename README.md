@@ -64,14 +64,14 @@ publicada. No se edita a mano.
 | Beast Busters (FF, SNK, 1989) | 1989 | snk | `ffbbusters_20261007` | Beast Busters (FF, SNK, 1989).mra |
 | Mechanized Attack (FF, SNK, 1989) | 1989 | snk | `ffmechatt_20261007` | Mechanized Attack (FF, SNK, 1989).mra |
 | Altair II (FF, Cidelsa, 198x) | 198? | cidelsa | `ffaltair_20260907` | Altair II (FF, Cidelsa, 198x).mra |
-| Hammer Boy (FF, Dinamic-Inder, 1990) | 1990 | inder | `ffmegaphx_20260925` | Hammer Boy (FF, Dinamic-Inder, 1990).mra |
+| Hammer Boy (FF, Dinamic-Inder, 1990) | 1990 | inder | `ffmegaphx_20261216` | Hammer Boy (FF, Dinamic-Inder, 1990).mra |
 | Over Drive (FF, Konami, 1990) | 1990 | konami | `ffoverdriv_20261004` | Over Drive (FF, Konami, 1990).mra |
 | Big Karnak (FF, Gaelco, 1991) | 1991 | gaelco | `ffbigkarnk_20260901` | Big Karnak (FF, Gaelco, 1991).mra |
 | Detana!! Twin Bee (FF, Japan ver J, Konami, 1991) | 1991 | konami | `ffblswhstl_20260926` | Detana!! Twin Bee (FF, Japan ver J, Konami, 1991).mra |
-| Mega Phoenix (FF, Dinamic-Inder, 1991) | 1991 | inder | `ffmegaphx_20260925` | Mega Phoenix (FF, Dinamic-Inder, 1991).mra |
+| Mega Phoenix (FF, Dinamic-Inder, 1991) | 1991 | inder | `ffmegaphx_20261216` | Mega Phoenix (FF, Dinamic-Inder, 1991).mra |
 | Xexex (FF ver EAA) | 1991 | konami | `ffxexex_20260930` | Xexex (FF ver EAA).mra |
 | Wild West C.O.W.-Boys of Moo Mesa (FF, Konami, 1992) | 1992 | konami | `ffmoomesa_20260728` | Wild West C.O.W.-Boys of Moo Mesa (FF, Konami, 1992).mra |
-| YoYo Spell (prototype) (FF, Inder, 1992) | 1992 | inder | `ffmegaphx_20260925` | YoYo Spell (prototype) (FF, Inder, 1992).mra |
+| YoYo Spell (prototype) (FF, Inder, 1992) | 1992 | inder | `ffmegaphx_20261216` | YoYo Spell (prototype) (FF, Inder, 1992).mra |
 | Glass (FF, Gaelco, 1993) | 1993 | gaelco | `ffglass_20260917` | Glass (FF, Gaelco, 1993).mra |
 | Martial Champion (FF ver EAB) | 1993 | konami | `ffmtlchamp_20260904` | Martial Champion (FF ver EAB).mra |
 | Mystic Warriors (FF ver EAA) | 1993 | konami | `ffmystwarr_20260911` | Mystic Warriors (FF ver EAA).mra |
@@ -93,6 +93,7 @@ publicada. No se edita a mano.
 | Solar Assault (FF, Konami, 1997) | 1997 | konami | `ffgticlub_20261113` | Solar Assault (FF, Konami, 1997).mra |
 | Solar Assault CRT 480i (FF, Konami, 1997) | 1997 | konami | `ffgticlubsd_20261116` | Solar Assault CRT 480i (FF, Konami, 1997).mra |
 | Aero Fighters (FF, Video System, 1992) |  |  | `ffaerofgt_20260917` | Aero Fighters (FF, Video System, 1992).mra |
+| After the War (FF, Dinamic-Inder, 1991) |  |  | `ffmegaphx_20261216` | After the War (FF, Dinamic-Inder, 1991).mra |
 | Asterix (FF ver EAD) |  | konami | `ffasterix_20260929` | Asterix (FF ver EAD).mra |
 | Operation Wolf (FF, World, rev 2, set 1) |  | taito | `ffopwolf_20260718` | Operation Wolf (FF, World, rev 2, set 1).mra |
 | Squash (FF, Gaelco, 1992) |  |  | `ffsquash_20260918` | Squash (FF, Gaelco, 1992).mra |
